@@ -1,0 +1,16 @@
+.DS_Store
+~$*
+.Rhistory
+.RData
+.Rproj.user/
+__pycache__/
+.ipynb_checkpoints/
+
+# Files the scripts write when they run
+risk_return.csv
+covmatrix.csv
+weightsShort.csv
+goodCandidateStocks.csv
+Brinson_Downloaded_Securities.xlsx
+F-F_Research_Data_Factors_daily*
+ff_factors/
